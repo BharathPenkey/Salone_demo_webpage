@@ -3,20 +3,17 @@
 
 <p>The code is consistent and can be easily maintained as we have followed a good coding standards. We want everyone to easily understand it and modify it according to their requirement. As the main goal of providing these templates is to give you something to work on before even starting.</p>
 
-
 <h2>FREE FOR BOTH PERSONAL AND COMMERCIAL USE</h2>
 
 <p>This HTML Template is provided by TemplatesJungle.com and is free to use in both personal and commercial projects as long as you don't remove our credit link in the footer.</p>
 
 <p>However, you can remove the credit link by paying for No Attribution version of the template.</p>
 
-
 <h2>RIGHTS</h2>
 
 <p>You are allowed to use it in your personal projects and commercial projects.</p>
 
 <p>You can modify and sell it to your clients.</p>
-
 
 <h2>PROHIBITIONS</h2>
 
@@ -30,13 +27,11 @@
 
 <p>You cannot host the download file in your website.</p>
 
-
 <h2>SUPPORT</h2>
 
 <p>You can contact us to report any bugs and errors in the template. We will try and fix them immediately although it's a free resource.</p>
 
 <p>Feel free to let us know about what you want to see in the future downloads. We will definitely give it a thought while creating our next freebie.</p>
-
 
 <h2>CREDITS & REFERENCES<h2>
 
@@ -59,8 +54,4 @@
 <p>Swiper Slider - <a href="https://swiperjs.com/" target="_blank">https://swiperjs.com/</a></p>
 <p>Slick Slider - <a href="https://kenwheeler.github.io/slick/" target="_blank">https://kenwheeler.github.io/slick/</a></p>
 <p>Chocolat.js – a Free Lightbox Plugin -<a href="http://chocolat.insipi.de/" target="_blank">http://chocolat.insipi.de/</a></p>
-<p>Magnific Lightbox - <a href="https://github.com/dimsemenov/Magnific-Popup" target="_blank">https://github.com/dimsemenov/Magnific-Popup</a></p>
-
-<p>Thanks for downloading from TemplatesJungle.com !</p>
-
-
+<p> <a href="https://github.com/BharathPenkey/Salone_demo_webpage" target="_blank">https://github.com/BharathPenkey/Salone_demo_webpage </a> </p>
